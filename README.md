@@ -73,11 +73,6 @@ class Timur:
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=daulbai&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=daulbai&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
-
-<br/><br/>
-
 <img src="https://streak-stats.demolab.com?user=daulbai&theme=tokyonight&hide_border=true&background=0F2027&ring=2C9CDB&fire=2C9CDB&currStreakLabel=2C9CDB" alt="GitHub streak" />
 
 </div>
