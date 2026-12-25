@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Timur%20Daulbai&fontSize=55&fontColor=ffffff" width="100%" alt="Timur Daulbai" />
+
 <a href="https://github.com/daulbai">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=2C9CDB&center=true&vCenter=true&width=720&lines=Aspiring+Machine+Learning+Engineer;Building+AI+for+the+Karakalpak+Language;Data+%7C+Python+%7C+Java+%7C+C%2B%2B;Turning+Coursework+into+Working+Software" alt="Typing SVG" />
 </a>
@@ -70,6 +72,11 @@ class Timur:
 ## 📊 GitHub stats
 
 <div align="center">
+
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=daulbai&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub stats" />
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=daulbai&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
+
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=daulbai&theme=tokyonight&hide_border=true&background=0F2027&ring=2C9CDB&fire=2C9CDB&currStreakLabel=2C9CDB" alt="GitHub streak" />
 
