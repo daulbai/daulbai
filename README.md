@@ -74,6 +74,14 @@ class Timur:
 
 <img src="https://streak-stats.demolab.com?user=daulbai&hide_border=true&background=0D1117&border=1E3A8A&stroke=1E3A8A&ring=A78BFA&fire=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A78BFA&sideLabels=22D3EE&dates=94A3B8" alt="GitHub streak" />
 
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/daulbai/daulbai/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/daulbai/daulbai/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/daulbai/daulbai/output/github-contribution-grid-snake.svg" />
+</picture>
+
 </div>
 
 ---
