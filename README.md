@@ -64,8 +64,6 @@ class Timur:
 |---|---|---|
 | [**bakkal-stok**](https://github.com/daulbai/bakkal-stok) | Stock and sales tracking system for a small grocery store | HTML |
 | [**grup_9**](https://github.com/daulbai/grup_9) | Python group project | Python |
-| [**BSM307-TCP**](https://github.com/daulbai/BSM307-TCP) | Computer networks coursework — TCP | Python |
-| [**BSM306_Portal**](https://github.com/daulbai/BSM306_Portal) | Data structures coursework portal | Java |
 
 ---
 
