@@ -32,7 +32,7 @@ From Karakalpakstan, Uzbekistan.
 | Data checks | SQL fundamentals |
 | Workflow | Git, GitHub, GitHub Actions |
 
-> Building a QA portfolio repository with test plans, test cases, bug reports and automated UI/API tests — coming in spring 2027.
+> QA portfolio repository is live: [qa-portfolio](https://github.com/daulbai/qa-portfolio) — test plans, test cases, bug reports and pytest API tests.
 
 ## Tech stack
 
@@ -51,10 +51,12 @@ From Karakalpakstan, Uzbekistan.
 |---|---|---|
 | [**bakkal-stok**](https://github.com/daulbai/bakkal-stok) | Stock and sales tracking system for a small grocery store | HTML |
 | [**grup_9**](https://github.com/daulbai/grup_9) | Network topology delay & reliability analysis (250 nodes) | Python, Streamlit |
+| [**qa-portfolio**](https://github.com/daulbai/qa-portfolio) | QA practice: test plans, cases, bug reports, API tests | Python, pytest |
 
 ## Current focus
 
-- 🧪 QA fundamentals and test automation portfolio (spring 2027)
+- 🧪 QA fundamentals and test automation portfolio
+- 👁️ Eye-tracking ML project: learning-difficulty risk prediction (40 participants, participant-level validation)
 - 🎯 Open to **QA internship opportunities in Istanbul, summer 2027**
 - 🏠 After graduation: returning to Uzbekistan and building a career in software quality
 - 🤖 Side interest: machine learning and AI for the Karakalpak language
